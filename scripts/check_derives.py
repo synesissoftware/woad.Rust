@@ -2,7 +2,7 @@
 """
 Verify DERIVE_LAYOUT: multi-trait `#[derive(...)]` macros must be split
 into separate single-trait lines, ordered alphabetically by trait name,
-except tightly coupled groups (Eq/PartialEq, Ord/PartialOrd).
+except tightly coupled groups (Clone/Copy, Eq/PartialEq, Ord/PartialOrd).
 """
 
 from __future__ import annotations
@@ -13,6 +13,7 @@ from pathlib import Path
 
 
 COUPLED_TRAIT_GROUPS = [
+    ["Clone", "Copy"],
     ["Eq", "PartialEq"],
     ["Ord", "PartialOrd"],
 ]

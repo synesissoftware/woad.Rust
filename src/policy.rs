@@ -35,8 +35,7 @@ use std::{
  */
 
 /// Prevailing colour policy. Discriminants are the **woad** 0.3.0 values.
-#[derive(Clone)]
-#[derive(Copy)]
+#[derive(Clone, Copy)]
 #[derive(Debug)]
 #[derive(Eq, PartialEq)]
 #[repr(i32)]
