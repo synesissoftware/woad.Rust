@@ -221,5 +221,4 @@ None (currently).
 
 **woad.Rust** is released under the 3-clause BSD license. See [LICENSE](./LICENSE) for details.
 
-
 <!-- ########################### end of file ########################### -->
